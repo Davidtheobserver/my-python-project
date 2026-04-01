@@ -48,8 +48,8 @@ data = {
 
 df = pd.DataFrame(data)
 
-print(df.head())          # first 5 rows
-print(f"\nShape: {df.shape}")  # rows, columns
+print(df.head())        
+print(f"\nShape: {df.shape}") 
 
 print("\n📊 Basic P&L Stats:")
 print(f"Total P&L    : ${df['pnl'].sum()}")
